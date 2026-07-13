@@ -306,7 +306,7 @@ https://github.com/EdetSimon
 
 LinkedIn:
 ```
-https://linkedin.com/in/yourprofile
+https://www.linkedin.com/in/edetsimon/
 ```
 
 ---
