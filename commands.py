@@ -1,95 +1,43 @@
+from telegram import _update, Update
+from telegram.ext import ContextTypes
+
 from analyzers.csv_analyzer import CSVAnalyzer
-from analysis_prompts import build_executive_summary_prompt
+from memory.sessions import get_dataset
+
+async def analyze(update: Update, context: ContextTypes.DEFAULT_TYPE):
+
+    path = get_dataset(update.effective_user.id)
+
+    if path is None:
+
+        await update.message.reply_text("📂 Please upload a CSV first.")
+
+        return
+
+    analyzer = CSVAnalyzer(path)
+
+    analyzer.load_data()
+
+    summary = analyzer.get_summary()
+
+    message = f"""
+📊 Dataset Summary
+
+Rows: {summary['rows']}
+Columns: {summary['columns']}
+
+Columns:
+{", ".join(summary['column_names'])}
+"""
+
+    await update.message.reply_text(message)
 
 
 
-class CommandHandler:
-
-    def __init__(self, chatbot):
-
-        self.chatbot = chatbot
-
-        self.commands = {
-            "/help": self.help,
-            "/clear": self.clear,
-            "/history": self.history,
-            "/save": self.save,
-            "/load": self.load,
-            "/analyze": self.analyze,
-        }
-
-    def help(self):
-        print(self.chatbot.help_menu())
-
-    def clear(self):
-        self.chatbot.clear_memory()
-        print("🧹 Memory cleared.")
-
-    def history(self):
-
-        for message in self.chatbot.show_history():
-
-            print(f"{message['role'].title()}: {message['content']}")
-
-    def save(self):
-
-        self.chatbot.save_memory()
-
-        print("💾 Conversation saved.")
 
 
-    def load(self):
-
-       self.chatbot.load_memory()
-
-       print("📂 Conversation loaded.")
 
 
-    def execute(self, command):
-
-        action = self.commands.get(command)
-
-        if action:
-            action()
-            return True
-
-        return False
-
-
-    def analyze(self):
-
-        print("\n📊 CSV Analysis Mode")
-
-        file_path = input("CSV Path: ")
-
-        try:
-
-            analyzer = CSVAnalyzer(file_path)
-
-            analyzer.load_data()
-
-            print(f"\nDataset loaded successfully.")
-
-            print("\n📊 Calculating statistics...")
-
-            report = analyzer.generate_report()
-
-            prompt = build_executive_summary_prompt(report)
-
-            print("\n🤖 Generating executive report...\n")
-
-            ai_report = self.chatbot.generate_analysis_report(prompt)
-
-            print("\n" + "=" * 50)
-            print("EXECUTIVE SALES REPORT")
-            print("=" * 50)
-            print(ai_report)
-
-        except FileNotFoundError:
-
-            print("\n❌ File not found.")
-
-            return
 
 
 

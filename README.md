@@ -1,322 +1,305 @@
 <p align="center">
-  <img src="assets/nova_ai_studio.png" alt="Nova AI Studio Banner" width="100%">
+  <img src="screenshots/nova-ai-analyst-banner1.png" width="100%">
 </p>
+
+<h1 align="center">🤖 Nova AI Analyst</h1>
 
 <p align="center">
 
-![Python](https://img.shields.io/badge/Python-3.14-blue?style=for-the-badge&logo=python)
-![Ollama](https://img.shields.io/badge/Ollama-LLM-purple?style=for-the-badge)
-![Pandas](https://img.shields.io/badge/Pandas-Data%20Analysis-darkblue?style=for-the-badge&logo=pandas)
-![Status](https://img.shields.io/badge/Status-Portfolio-success?style=for-the-badge)
+AI-Powered Business Intelligence Assistant for Telegram
+
+Analyze CSV datasets, generate executive AI reports, detect KPIs automatically, and export professional PDF reports.
 
 </p>
 
 ---
 
-# Nova AI Studio
+# ✨ Features
 
-**Nova AI Studio** is an AI-powered command-line assistant built with Python and Ollama that combines conversational AI with business intelligence.
+✅ Upload CSV datasets directly through Telegram
 
-Unlike a traditional chatbot, Nova can analyze CSV datasets, calculate business metrics, and generate executive-level business reports using an LLM.
+✅ Automatic KPI Detection
 
-This project demonstrates Python software engineering, prompt engineering, data analysis, AI integration, and modular application design.
+✅ AI Executive Business Reports
 
----
+✅ Professional PDF Export
 
-# Features
+✅ Dataset Statistics
 
-- AI-powered chatbot using Ollama
-- Persistent conversation memory
-- Custom command system
-- CSV dataset analysis
-- Business KPI calculation
-- AI-generated executive reports
-- Modular project architecture
-- Prompt engineering workflow
-- Clean and extensible codebase
+✅ Smart Business Snapshot
+
+✅ Automatic Date Detection
+
+✅ Missing Value Analysis
+
+✅ Multi-user Support
 
 ---
 
-# Demo
+# 🏗 System Architecture
 
-## Application Startup
+<p align="center">
+<img src="screenshots/workflow.png" width="95%">
+</p>
 
-![Startup](assets/startup.png)
+Nova AI Analyst is built around a modular AI-powered architecture.
 
----
+The workflow consists of:
 
-## Help Command
-
-![Help](assets/help_command.png)
-
----
-
-## CSV Analysis
-
-Users can analyze any CSV dataset.
-
-```
-/analyze
-```
-
-Nova automatically calculates business statistics before sending them to the LLM.
-
-![Analyze](assets/analyze_command.png)
+- Telegram Interface
+- CSV Processing Engine
+- KPI Detection
+- Statistics Generator
+- AI Engine: Groq API (Llama 3.3 70B Versatile)
+- Executive Report Generator
+- PDF Export
 
 ---
 
-## AI Executive Report
+# 🚀 AI Workflow
 
-Instead of simply printing statistics, Nova transforms structured data into a professional executive report.
+1️⃣ Upload CSV
 
-The report includes:
+↓
 
-- Executive Summary
-- Business Insights
-- Risks
-- Opportunities
-- Recommendations
+2️⃣ Dataset Validation
 
-![Executive Report](assets/executive_report.png)
+↓
 
----
+3️⃣ Automatic KPI Detection
 
-# Sample Dataset
+↓
 
-The project includes a sample sales dataset used for testing.
+4️⃣ Statistics Generation
 
-| OrderID | Product | Region | Revenue |
-|----------|----------|---------|---------|
-|1001|Laptop|West|1200|
-|1002|Phone|East|800|
+↓
 
-Screenshot:
+5️⃣ AI Executive Analysis
 
-![Dataset](assets/sample_dataset.png)
+↓
 
----
+6️⃣ PDF Report Creation
 
-# AI Workflow
+↓
 
-Nova follows a structured AI workflow.
-
-```
-CSV File
-      │
-      ▼
-CSV Analyzer
-      │
-Business Statistics
-      │
-      ▼
-Prompt Builder
-      │
-      ▼
-Ollama LLM
-      │
-      ▼
-Executive Business Report
-```
-
-Workflow Diagram:
-
-![Workflow](assets/workflow.png)
+7️⃣ Delivered inside Telegram
 
 ---
 
-# Technologies Used
+# 📊 Technology Stack
 
-Nova AI Studio combines AI engineering with data analytics.
+<p align="center">
+<img src="screenshots/technologies_used.png" width="90%">
+</p>
 
-![Technologies](assets/technologies.png)
-
-### Core Stack
+### Backend
 
 - Python
-- Ollama
+
 - Pandas
-- JSON
-- Prompt Engineering
-- Object-Oriented Programming
+
+- python-telegram-bot
 
 ---
 
-# Project Structure
+### AI
 
-```
-Nova_AI_Studio/
-│
-├── analyzers/
-│   ├── __init__.py
-│   └── csv_analyzer.py
-│
-├── memory/
-│   └── conversation.json
-│
-├── screenshots/
-│
-├── analysis_prompts.py
-├── chatbot.py
-├── commands.py
-├── config.py
-├── prompts.py
-├── app.py
-├── requirements.txt
-├── README.md
-```
+- Groq
 
-Project Layout:
-
-![Project Structure](assets/project_structure.png)
+- Llama 3.3 70B Versatile
 
 ---
 
-# Available Commands
+### Reporting
 
-| Command | Description |
-|----------|-------------|
-| /help | Show available commands |
-| /history | View conversation history |
-| /save | Save conversation |
-| /load | Load conversation |
-| /clear | Clear memory |
-| /analyze | Analyze CSV file |
+- ReportLab
 
 ---
 
-# Future Roadmap
+### Storage
 
-Nova AI Studio will continue evolving with additional capabilities.
+- Local Sessions
 
-### Planned Features
+- CSV Files
 
-- Excel (.xlsx) support
-- PDF report export
-- Interactive dashboard generation
-- Data visualization
-- Multiple dataset analysis
-- SQL database integration
-- Streamlit web interface
-- RAG knowledge base
-- Multi-agent AI workflows
-
-Roadmap:
-
-![Roadmap](assets/future_roadmap.png)
+- PDF Reports
 
 ---
 
-# Installation
+# 📷 Application Preview
 
-Clone the repository
+## Home
+
+<img src="screenshots/01_cover.png">
+
+---
+
+## Upload Dataset
+
+<img src="screenshots/02_upload.png">
+
+---
+
+## Business Snapshot
+
+<img src="screenshots/03_snapshot.png">
+
+---
+
+## AI Analysis
+
+<img src="screenshots/04_analysis.png">
+
+---
+
+## Executive Report
+
+<img src="screenshots/05_pdf_report1.png">
+
+---
+
+## PDF Preview
+
+<img src="screenshots/06_pdf_report2.png">
+
+---
+
+## Help Menu
+
+<img src="screenshots/07_help.png">
+
+---
+
+# 📈 Project Statistics
+
+| Feature | Status |
+|----------|--------|
+| CSV Upload | ✅ |
+| KPI Detection | ✅ |
+| AI Reports | ✅ |
+| PDF Export | ✅ |
+| Dataset Statistics | ✅ |
+| Telegram Bot | ✅ |
+| Multi-user Support | ✅ |
+| Cloud Deployment | 🔄 Planned |
+
+---
+
+# 🗺 Future Roadmap
+
+<p align="center">
+<img src="screenshots/future_roadmap.png" width="100%">
+</p>
+
+Upcoming versions include:
+
+- Excel (.xlsx) Support
+
+- Interactive Charts
+
+- Web Dashboard
+
+- Database Integration
+
+- Predictive Analytics
+
+- Cloud Deployment
+
+- Team Collaboration
+
+---
+
+# ⚡ Installation
 
 ```bash
-git clone https://github.com/yourusername/Nova_AI_Studio.git
-```
+git clone https://github.com/yourusername/Nova_AI_Analyst.git
 
-Navigate into the project
+cd Nova_AI_Analyst
 
-```bash
-cd Nova_AI_Studio
-```
-
-Install dependencies
-
-```bash
 pip install -r requirements.txt
 ```
 
-Run Nova
+---
+
+## Start Ollama
 
 ```bash
-python app.py
+ollama serve
 ```
 
 ---
 
-# Example Usage
+## Pull Gemma
 
-```
-You: /analyze
-
-CSV Path:
-sales.csv
-
-Dataset loaded successfully.
-
-Calculating statistics...
-
-Generating executive report...
-
-Executive Summary
-
-Business Insights
-
-Risks
-
-Opportunities
-
-Recommendations
+```bash
+ollama pull gemma3
 ```
 
 ---
 
-# Skills Demonstrated
+## Configure
 
-This project showcases practical experience with:
+Create a `.env`
 
-- Python Development
-- Object-Oriented Programming
-- Prompt Engineering
-- AI Application Development
-- Data Analysis
-- Business Intelligence
-- LLM Integration
-- Software Architecture
-- Git & GitHub
-- Documentation
+```env
+BOT_TOKEN=your_telegram_bot_token
+MODEL_NAME=gemma3
+```
 
 ---
 
-# Why This Project Matters
+## Run
 
-Most AI chatbot projects only demonstrate conversational ability.
-
-Nova AI Studio goes a step further by integrating:
-
-- AI
-- Data Analytics
-- Business Intelligence
-- Software Engineering
-
-This creates a practical business assistant capable of transforming raw business data into executive insights.
+```bash
+python main.py
+```
 
 ---
 
-# Author
+# 📂 Project Structure
 
-**Edet Simon (Alphaa)**
+```text
+Nova_AI_Analyst/
+│
+├── analyzers/
+├── bot/
+├── data/
+├── memory/
+├── nova_ai/
+├── reports/
+├── screenshots/
+├── utils/
+│
+├── handlers.py
+├── main.py
+├── requirements.txt
+└── README.md
+```
+
+---
+
+# 👨‍💻 Developer
+
+**Edet Simon**
 
 Python Developer | Backend Developer | AI Engineer | Technical Analyst
 
-GitHub:
-```
-https://github.com/EdetSimon
-```
+---
 
-LinkedIn:
-```
-https://www.linkedin.com/in/edetsimon/
-```
+# ⭐ Support
+
+If you enjoyed this project,
+
+⭐ Star the repository
+
+🍴 Fork it
+
+🐛 Report Issues
+
+🤝 Contribute
 
 ---
 
-# License
+# 📄 License
 
-This project is licensed under the MIT License.
-
-```
-MIT License © 2026 Edet Simon
-```
-
-⭐ If you found this project interesting, consider giving it a star.
+MIT License

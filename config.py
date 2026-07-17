@@ -1,7 +1,7 @@
-MODEL_NAME = "gemma3:4b"
+import os
 
-APP_NAME = "Nova AI Studio"
+from dotenv import load_dotenv
 
-VERSION = "1.0"
+load_dotenv()
 
-MEMORY_FILE = "conversation.json"
+BOT_TOKEN = os.getenv("TELEGRAM_BOT_TOKEN")
